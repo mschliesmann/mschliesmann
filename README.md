@@ -1,8 +1,6 @@
 # Hi, I'm Marlena 👋
 
-**Software Engineer | Full-Stack, Backend & Cloud | APIs, Automation & AI**
-
-I'm a Chicago-based engineer who loves turning ideas into practical software, from enterprise automation to products built from the ground up.
+I'm a Chicago-based software engineer who loves turning ideas into reliable, easy-to-extend software, from enterprise automation to full-stack cloud apps, always prioritizing efficiency and embracing new technologies.
 
 - 🏡 Co-founded and built the direct-booking platform for [Schliesmann Estates](https://schliesmannestates.com) (Node.js, Google Cloud, Stripe, SendGrid)
 - 🔐 Engineered enterprise IAM automation across Active Directory and Entra ID
